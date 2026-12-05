@@ -107,7 +107,7 @@ The old API ID was `t6g0et1whj`. Replace it with the new one in:
 
 - `deaddrop-cli/deaddrop.js`: `API_URL`
 - `index.html`: `saveUrl` and `readUrl`
-- `dead-drop-vault/.env.local` (not in git; create it if it's missing):
+- `dead-drop-vault/.env.local` (not in git; copy it from `.env.example` if it's missing):
 
 ```
 NEXT_PUBLIC_API_SAVE_URL=https://<NEW_ID>.execute-api.ap-south-1.amazonaws.com/dev/v2/complete
