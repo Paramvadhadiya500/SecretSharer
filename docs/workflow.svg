@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1080" viewBox="0 0 1640 1080" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/>
+    </marker>
+    <style>
+      .t  { font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .b  { font-size: 16px; fill: #334155; }
+      .n  { font-size: 18px; font-weight: 700; fill: #fff; }
+      .lane { font-size: 20px; font-weight: 800; letter-spacing: 3px; }
+      .ct { font-size: 20px; font-weight: 700; fill: #7c2d12; }
+      .cb { font-size: 15px; fill: #9a3412; }
+      .al { font-size: 14px; fill: #334155; font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect width="1640" height="1080" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="820" y="62" text-anchor="middle" font-size="40" font-weight="800" fill="#0f172a">🛡️ DeadDrop: how a secret travels</text>
+  <text x="820" y="102" text-anchor="middle" font-size="20" fill="#475569">Locked in your browser  →  stored as gibberish  →  destroyed after reading</text>
+
+  <!-- Lane backgrounds -->
+  <rect x="30" y="140" width="1540" height="230" rx="18" fill="#eff6ff" stroke="#bfdbfe"/>
+  <rect x="30" y="410" width="1540" height="250" rx="18" fill="#fff7ed" stroke="#fed7aa"/>
+  <rect x="30" y="700" width="1540" height="220" rx="18" fill="#f0fdf4" stroke="#bbf7d0"/>
+
+  <text class="lane" fill="#1d4ed8" transform="translate(98,255) rotate(-90)" text-anchor="middle">SENDER</text>
+  <text class="lane" fill="#c2410c" transform="translate(98,535) rotate(-90)" text-anchor="middle">AWS CLOUD</text>
+  <text class="lane" fill="#15803d" transform="translate(98,810) rotate(-90)" text-anchor="middle">RECEIVER</text>
+
+  <!-- ===== SENDER CARDS ===== -->
+  <g>
+    <rect x="160" y="170" width="300" height="175" rx="14" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <circle cx="190" cy="200" r="17" fill="#2563eb"/><text x="190" y="206" class="n" text-anchor="middle">1</text>
+    <text x="218" y="208" class="t">Write the secret ✍️</text>
+    <text x="180" y="248" class="b">Text and/or a file (≤10 MB),</text>
+    <text x="180" y="272" class="b">a password, a self-destruct</text>
+    <text x="180" y="296" class="b">timer and how many views</text>
+    <text x="180" y="320" class="b">are allowed.</text>
+  </g>
+  <g>
+    <rect x="520" y="170" width="300" height="175" rx="14" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <circle cx="550" cy="200" r="17" fill="#2563eb"/><text x="550" y="206" class="n" text-anchor="middle">2</text>
+    <text x="578" y="208" class="t">Lock it in browser 🔒</text>
+    <text x="540" y="248" class="b">AES-256 encryption with a key</text>
+    <text x="540" y="272" class="b">made from the password.</text>
+    <text x="540" y="304" class="b" font-weight="700" fill="#1d4ed8">The password is never sent</text>
+    <text x="540" y="326" class="b" font-weight="700" fill="#1d4ed8">to any server.</text>
+  </g>
+  <g>
+    <rect x="880" y="170" width="300" height="175" rx="14" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <circle cx="910" cy="200" r="17" fill="#2563eb"/><text x="910" y="206" class="n" text-anchor="middle">3</text>
+    <text x="938" y="208" class="t">Upload locked data ☁️</text>
+    <text x="900" y="248" class="b">Only scrambled data reaches</text>
+    <text x="900" y="272" class="b">AWS. Files go straight to S3</text>
+    <text x="900" y="296" class="b">using a temporary upload</text>
+    <text x="900" y="320" class="b">link.</text>
+  </g>
+  <g>
+    <rect x="1240" y="170" width="300" height="175" rx="14" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+    <circle cx="1270" cy="200" r="17" fill="#2563eb"/><text x="1270" y="206" class="n" text-anchor="middle">4</text>
+    <text x="1298" y="208" class="t">Get a share link 🔗</text>
+    <text x="1260" y="248" class="b">Send the link one way (chat,</text>
+    <text x="1260" y="272" class="b">email) and the password</text>
+    <text x="1260" y="296" class="b">another way (call, SMS).</text>
+    <text x="1260" y="326" class="b" font-weight="700" fill="#1d4ed8">Never together!</text>
+  </g>
+
+  <!-- sender arrows -->
+  <line x1="462" y1="257" x2="516" y2="257" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+  <line x1="822" y1="257" x2="876" y2="257" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+  <line x1="1182" y1="257" x2="1236" y2="257" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+
+  <!-- ===== AWS ===== -->
+  <text x="575" y="447" text-anchor="middle" font-size="18" font-weight="700" fill="#9a3412">Stores only locked data. AWS can’t read your secret.</text>
+
+  <g>
+    <rect x="175" y="470" width="320" height="160" rx="14" fill="#fff" stroke="#f97316" stroke-width="2"/>
+    <text x="335" y="510" text-anchor="middle" class="ct">⚙️ API Gateway + Lambda</text>
+    <text x="335" y="545" text-anchor="middle" class="cb">The backend code:</text>
+    <text x="335" y="569" text-anchor="middle" class="cb">save · read · dashboard</text>
+    <text x="335" y="593" text-anchor="middle" class="cb">(+ WAF rate limiting)</text>
+  </g>
+  <g>
+    <rect x="525" y="470" width="320" height="160" rx="14" fill="#fff" stroke="#f97316" stroke-width="2"/>
+    <text x="685" y="510" text-anchor="middle" class="ct">🗄️ DynamoDB</text>
+    <text x="685" y="545" text-anchor="middle" class="cb">Locked text</text>
+    <text x="685" y="569" text-anchor="middle" class="cb">Views left · expiry timer</text>
+    <text x="685" y="593" text-anchor="middle" class="cb">Alert on/off</text>
+  </g>
+  <g>
+    <rect x="875" y="470" width="320" height="160" rx="14" fill="#fff" stroke="#f97316" stroke-width="2"/>
+    <text x="1035" y="510" text-anchor="middle" class="ct">🪣 S3 bucket</text>
+    <text x="1035" y="545" text-anchor="middle" class="cb">Locked file attachments</text>
+    <text x="1035" y="569" text-anchor="middle" class="cb">Uploaded and downloaded</text>
+    <text x="1035" y="593" text-anchor="middle" class="cb">directly by the browser</text>
+  </g>
+  <g>
+    <rect x="1225" y="470" width="320" height="160" rx="14" fill="#fff" stroke="#f97316" stroke-width="2"/>
+    <text x="1385" y="510" text-anchor="middle" class="ct">📧 SNS</text>
+    <text x="1385" y="545" text-anchor="middle" class="cb">Sends a “burn receipt”</text>
+    <text x="1385" y="569" text-anchor="middle" class="cb">email when the secret</text>
+    <text x="1385" y="593" text-anchor="middle" class="cb">is destroyed</text>
+  </g>
+
+  <!-- step 3 into AWS -->
+  <line x1="1030" y1="347" x2="1030" y2="466" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="1042" y="395" class="al">🔒 locked data</text>
+
+  <!-- ===== RECEIVER CARDS ===== -->
+  <g>
+    <rect x="160" y="725" width="300" height="170" rx="14" fill="#fff" stroke="#22c55e" stroke-width="2"/>
+    <circle cx="190" cy="755" r="17" fill="#16a34a"/><text x="190" y="761" class="n" text-anchor="middle">5</text>
+    <text x="218" y="763" class="t">Open link + password</text>
+    <text x="180" y="803" class="b">The receiver opens the link</text>
+    <text x="180" y="827" class="b">and types the password they</text>
+    <text x="180" y="851" class="b">got through the other channel.</text>
+  </g>
+  <g>
+    <rect x="520" y="725" width="300" height="170" rx="14" fill="#fff" stroke="#22c55e" stroke-width="2"/>
+    <circle cx="550" cy="755" r="17" fill="#16a34a"/><text x="550" y="761" class="n" text-anchor="middle">6</text>
+    <text x="578" y="763" class="t">Fetch from AWS 📥</text>
+    <text x="540" y="803" class="b">AWS returns the locked data</text>
+    <text x="540" y="827" class="b">and counts down one view.</text>
+    <text x="540" y="851" class="b">It still can’t read it.</text>
+  </g>
+  <g>
+    <rect x="880" y="725" width="300" height="170" rx="14" fill="#fff" stroke="#22c55e" stroke-width="2"/>
+    <circle cx="910" cy="755" r="17" fill="#16a34a"/><text x="910" y="761" class="n" text-anchor="middle">7</text>
+    <text x="938" y="763" class="t">Unlock in browser 🔓</text>
+    <text x="900" y="803" class="b">The browser decrypts it</text>
+    <text x="900" y="827" class="b">locally with the password.</text>
+    <text x="900" y="851" class="b">Wrong password = just an error.</text>
+  </g>
+  <g>
+    <rect x="1240" y="725" width="300" height="170" rx="14" fill="#fff" stroke="#ef4444" stroke-width="2.5"/>
+    <circle cx="1270" cy="755" r="17" fill="#dc2626"/><text x="1270" y="761" class="n" text-anchor="middle">8</text>
+    <text x="1298" y="763" class="t">Burn after reading 🔥</text>
+    <text x="1260" y="803" class="b">On the last view the record</text>
+    <text x="1260" y="827" class="b">is deleted and a “secret</text>
+    <text x="1260" y="851" class="b">was opened” email is sent.</text>
+  </g>
+
+  <!-- receiver arrows -->
+  <line x1="462" y1="810" x2="516" y2="810" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+  <line x1="822" y1="810" x2="876" y2="810" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+  <line x1="1182" y1="810" x2="1236" y2="810" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+
+  <!-- AWS <-> step 6 -->
+  <line x1="640" y1="721" x2="640" y2="636" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+  <line x1="700" y1="636" x2="700" y2="721" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="630" y="684" class="al" text-anchor="end">ask with ID</text>
+  <text x="712" y="684" class="al">🔒 locked data</text>
+
+  <!-- SNS -> step 8 -->
+  <line x1="1390" y1="634" x2="1390" y2="721" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#ah)"/>
+  <text x="1402" y="684" class="al" fill="#b91c1c">📧 alert</text>
+
+  <!-- Handoff: step 4 -> step 5 (outside AWS) -->
+  <path d="M1542,257 H1605 V965 H125 V810 H154" fill="none" stroke="#7c3aed" stroke-width="3" stroke-dasharray="10 7" marker-end="url(#ahr)"/>
+  <rect x="440" y="946" width="760" height="38" rx="19" fill="#f5f3ff" stroke="#7c3aed"/>
+  <text x="820" y="971" text-anchor="middle" font-size="17" font-weight="700" fill="#5b21b6">4 → 5   🔗 link by chat/email   +   🔑 password by call/SMS   (AWS never sees the password)</text>
+
+  <!-- Footer -->
+  <text x="820" y="1040" text-anchor="middle" font-size="19" fill="#0f172a"><tspan font-weight="800">Why not WhatsApp / Slack?</tspan> They keep messages forever in chats and backups. DeadDrop deletes the secret after it’s read.</text>
+</svg>
